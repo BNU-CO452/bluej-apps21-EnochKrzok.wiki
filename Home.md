@@ -15,4 +15,4 @@ I picked AI as it looked really interesting and it makes a decent amount of mone
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
 5. [App21-05-Songs]()
-6. [App21-06-Zuul]()
+6. [App21-06-Zuul](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/wiki/App21-06:-Zuul-Game)
