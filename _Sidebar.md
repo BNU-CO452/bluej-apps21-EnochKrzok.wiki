@@ -1,8 +1,8 @@
-## Home
+### Home
 
 >[Home](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/wiki)
 
-## Apps
+### Apps
  
 > [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/wiki/App21-01-Student-Enrolments)  
 > [App21-02-Grades](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/wiki/App21-02:-Grades)  
@@ -11,6 +11,6 @@
 > [App21-05-Songs](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/wiki/App21-05-Songs-Time-Constrained)  
 > [App21-06-Zuul](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/wiki/App21-06:-Zuul-Game)  
 
-## Other
+### Other
 
 >[BSc Awards](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/wiki/BSc-Award)
