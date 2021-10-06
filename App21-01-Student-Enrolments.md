@@ -2,7 +2,7 @@
 ![App211-enrollments](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App211a.jpg)
 ## Description
 This app is modelled on the way BNU (Bucks New University) works, and this is similar to most universities in the uk.      
-See [BSc Awards](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards)
+See [BSc Awards](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/wiki/BSc-Award)
 
 A Student can enrol on a Course.  The Course class stores the course code and the title of the course, and the Student class stores the students ID and name.  Java code already exists for most of the features. but this code must be tested.
 
