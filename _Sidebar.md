@@ -1,2 +1,2 @@
 # Home
-[Home]([Markdown Guide](https://www.markdownguide.org/getting-started/))
+[Home](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/wiki)
