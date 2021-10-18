@@ -60,8 +60,6 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ### Student Testing
 
-*To be replaced by students own screen shot including the students own details*   
-
 ![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app211-enrollments/tests/sreenshotOfTestingStage2.png)    
 
 *To be replaced by links to the students own text files*        
@@ -77,7 +75,7 @@ This is produced using the BlueJ extension called UML Class Icons just to show t
 [How to Install BlueJ Extensions ](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Extensions)
 
 ## Example Evaluation
-*Usually completed by the student*
+
 1. A course does not contain a list of students
 2. Course can only access a single Module
 3. There is no user interface and the program can only be used in BlueJ
