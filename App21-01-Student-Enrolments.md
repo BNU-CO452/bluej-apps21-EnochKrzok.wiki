@@ -66,14 +66,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 [Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app211-enrollments/tests/Tests01.txt)
 [Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app211-enrollments/tests/Tests02.txt)
 
-## BlueJ UML Design
-![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
-
-This is produced using the BlueJ extension called UML Class Icons just to show the difference between a full UML class diagram and the simple class diagram produced by BlueJ.
-    
-[How to Install BlueJ Extensions ](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Extensions)
-
-## Example Evaluation
+## Evaluation
 
 1. A course does not contain a list of students
 2. Course can only access a single Module
