@@ -42,7 +42,6 @@ Marks are always whole numbers and they can be converted into grades using the f
 2. Print out an enrolment list for a course.
 
 ## Design
-*To be replaced by the student*
 
 ![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
 
@@ -61,6 +60,8 @@ The following tests should be carried out first without any coding:-
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
 
+![stage 1 test](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app212-grades/tests/test1.png)
+
 ## Testing Stage 2
 You will see that the Student class cannot print out grades, module details or marks.  
 
@@ -78,10 +79,10 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-<em>To be added by the student</em>
+![stage 2 test](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app212-grades/tests/test2.png)
 
-[Link to the Terminal Window Tests Stage 1]()     
-[Link to the Terminal Window Tests Stage 2]()
+[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app212-grades/tests/test1.txt)     
+[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app212-grades/tests/test2.txt)
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
