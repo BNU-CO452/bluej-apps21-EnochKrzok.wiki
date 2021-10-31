@@ -41,6 +41,8 @@ Marks are always whole numbers and they can be converted into grades using the f
 1. Add a list of students to the course class.
 2. Print out an enrolment list for a course.
 
+![](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app212-grades/tests/test3.png)
+[Link to the Terminal Window of advanced requiremenets](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app212-grades/tests/test3.txt)
 ## Design
 
 ![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app212-grades/tests/design.png)
