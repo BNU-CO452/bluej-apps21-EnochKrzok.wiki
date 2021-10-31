@@ -95,4 +95,4 @@ A list of 5 possible limitations of its functionality or improvements that could
 2. No info can be stored about the year the student is in. 
 3. No way to change the marks of the student if they have to retake a module.
 4. It doesn't store any of the marks or grades(only usable until you turn it off, then you have to start from beginning). 
-5. No way to know how student did in each part of the module(for example 90% app1 and 88% app2 and so on). Only know final mark for module.
+5. No way to edit the hard code info (the course has a set of modules and they will be the same even if a different course is made).
