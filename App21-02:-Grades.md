@@ -90,10 +90,9 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. There is no user interface and the program can only be used in BlueJ.
+2. No info can be stored about the year the student is in. 
+3. No way to change the marks of the student if they have to retake a module.
+4. It doesn't store any of the marks or grades(only usable until you turn it off, then you have to start from beginning). 
+5. No way to know how student did in each part of the module(for example 90% app1 and 88% app2 and so on). Only know final mark for module.
