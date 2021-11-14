@@ -76,8 +76,8 @@ Test stage 2 of your app by:-
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. There is no user interface and the program can only be used in BlueJ.
+2. Only usable until you turn it off, then you have to start from beginning.
+3. No price associated with product.
+4. Can only be used on one machine at a time(So one person has to add, remove, buy, sell, etc by himself (a lot of work)).
+5. Don't have a hard limit on how many items you can buy (there is one were you can only have a 1000 per item but you can have unlimited items(would need unlimited space)).
