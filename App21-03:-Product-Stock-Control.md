@@ -33,6 +33,10 @@ Make sure that errors messages will be displayed if a user tries to sell more of
 ## Advanced Requirements
 Add a feature so that it possible to automatically re-stock all those products that have fallen below a fixed minimum stock level.  
 
+![Product Tests](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app213-products/tests/test3Adv.png)
+
+[A Link to the Terminal Window Printout of Tests Stage 3 Advanced Requirements](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app213-products/tests/test3Adv.txt)
+
 ## Testing
 ### Stage 1: Testing Product
 Test your app by:-
