@@ -81,22 +81,21 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  | |
-| 02 | Quit App | "quit" | Application ends |  | |
-| 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | "add", existing ID | Error Message |  | |
-| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
-| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
-| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
-| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
+| 01 | Print products | "print" | 10 Products printed | 10 Products printed | Did what it had to |
+| 02 | Quit App | "quit" | Application ends | Application ends | Did what it had to |
+| 03 | Add Product | "add", new ID and name | Product added | Product added | Did what it had to |
+| 04 | Add Product | "add", existing ID | Error Message | Error Message | Did what it had to |
+| 05 | Remove Product | "remove", existing ID | Product Removed | Product Removed | Did what it had to |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | Error Message | Did what it had to |
+| 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | Stock increased by 4 | Did what it had to |
+| 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | Stock decreased by 4 | Did what it had to |
+| 09 | Search Products | "search", name = "horizon" | Products that match "horizon" | Products that match "horizon" | Did what it had to |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | List of low stock products | Did what it had to |
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | List of products re-stocked by a certain number | Did more than it had to|
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+[Tests 1 to 6.txt](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app214-stock/test/test1-6.txt)   
+[Tests 7 to 11.txt](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/app214-stock/test/test7-11.txt)   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
