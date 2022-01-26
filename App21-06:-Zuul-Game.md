@@ -25,15 +25,15 @@ Students can work in teams of 2 for this application.
 
 ## Example Zuul Locations
 *Replaced by a simple diagram showing how all the locations connect*
-   [Village]    <---->   [Path] <----> [Dungeon Entrance] <----> [Forest] <----> [Valley] <----> [Rocky Mountain Path]
-       |                   |                                                                               |
- [North Beach]         [Meadow]                                                                      [Mountain Peak]
-       |                  |                                                                                |
- [Palm Beach] <----> [East Beach]                                                               [Wooded Mountain Path]
-                                                                                                           |
-                                                                                                      [Crossroad] <----> [?]
-                                                                                                           |              |
-                                                                                                         [?] <----> [Sandy Beach]
+   [Village]    <---->   [Path] <----> [Dungeon Entrance] <----> [Forest] <----> [Valley] <----> [Rocky Mountain Path]\n
+       |                   |                                                                               |\n
+ [North Beach]         [Meadow]                                                                      [Mountain Peak]\n
+       |                  |                                                                                |\n
+ [Palm Beach] <----> [East Beach]                                                               [Wooded Mountain Path]\n
+                                                                                                           |\n
+                                                                                                      [Crossroad] <----> [?]\n
+                                                                                                           |              |\n
+                                                                                                         [?] <----> [Sandy Beach]\n
 
 ## Software Design
 
