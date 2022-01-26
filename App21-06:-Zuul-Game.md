@@ -77,4 +77,13 @@ These walkthroughs should include*
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+1.A way to save progress (You can play the same run-through later after turning of game)
+2.Add a multiplayer (not lonely)
+3.Add a GUI (make it look better)
+4.Add a way to turn on the game without having to see the code.
+5.Improve the map
+6.Add more and better items
+7.Add more monsters (variety)
+8.Add different difficulties
+9.Add more stats
+10.Add new mechanics like attack speed magic and so on
