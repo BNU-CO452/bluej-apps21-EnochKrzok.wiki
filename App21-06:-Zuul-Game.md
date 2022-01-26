@@ -2,8 +2,7 @@
 *[IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 
 ## Description (10 Marks)
-*The student should replace description below with a full description of their specific game, including how the game can be won or lost*     
-*The student should replace the general user requirements with a full set of specific user requirements of their specific game* 
+You wake up on beach with no way home. You have to find some planks build a raft to win. If you die you lose.     
    
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
@@ -16,24 +15,31 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 locations.  
 The game prototype must include the following new features:-
-1. Add a Player object with status including 2 attributes such as energy level and a score.
-2. A set of Items that the player can pick up and use (minimum of 4)
-3. A Map object that contains a set of at least 8 interconnected locations
-4. An increased set of recognised commands (minimum of 2 additional commands)
-5. A clear single objective with a way of winning the game, and losing the game.
+1. Add a Player object with status including 2 attributes Hitpoints and strength.
+2. A set of Items that the player can pick up and use (glasses, planks, snack, katana, key)
+3. A Map object that contains a set of at least 8 interconnected locations (I got lots more)
+4. An increased set of recognised commands (use, look)
+5. A clear single objective with a way of winning the game, and losing the game(build a raft before dying).
 
 Students can work in teams of 2 for this application.
 
 ## Example Zuul Locations
 *Replaced by a simple diagram showing how all the locations connect*
-![Zuul Starting Locations](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+   [Village]    <---->   [Path] <----> [Dungeon Entrance] <----> [Forest] <----> [Valley] <----> [Rocky Mountain Path]
+       |                   |                                                                               |
+ [North Beach]         [Meadow]                                                                      [Mountain Peak]
+       |                  |                                                                                |
+ [Palm Beach] <----> [East Beach]                                                               [Wooded Mountain Path]
+                                                                                                           |
+                                                                                                      [Crossroad] <----> [?]
+                                                                                                           |              |
+                                                                                                         [?] <----> [Sandy Beach]
 
 ## Software Design
 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game* 
 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-EnochKrzok/blob/master/IJ-App06-Zuul/Diagram/App2106-UseCaseDiagram.jpg)  
 
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
